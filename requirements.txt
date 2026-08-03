@@ -1,0 +1,9 @@
+bitsandbytes 
+peft 
+trl 
+accelerate 
+datasets 
+transformers
+ipykernel
+ipywidgets
+python-dotenv
