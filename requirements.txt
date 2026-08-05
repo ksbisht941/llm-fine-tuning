@@ -7,3 +7,7 @@ transformers
 ipykernel
 ipywidgets
 python-dotenv
+pillow
+torchvision
+evaluate
+scikit-learn
