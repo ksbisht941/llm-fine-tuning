@@ -11,3 +11,8 @@ pillow
 torchvision
 evaluate
 scikit-learn
+torch
+tokenizer
+huggingface
+huggingface_hub
+pyarrow
