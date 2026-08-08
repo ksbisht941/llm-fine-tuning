@@ -54,3 +54,8 @@ wandb/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Food Classification Models
+vit-indian-food-classification/food_classification/
+vit-indian-food-classification/train_dir/
+
