@@ -59,3 +59,7 @@ Thumbs.db
 vit-indian-food-classification/food_classification/
 vit-indian-food-classification/train_dir/
 
+# Sentiment Classification Models
+sentiment-classification/bert_base_uncased_text-classification-model/
+sentiment-classification/bert_base_uncased_trained_model/
+sentiment-classification/tmp_trainer/
