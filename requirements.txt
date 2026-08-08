@@ -16,3 +16,8 @@ tokenizer
 huggingface
 huggingface_hub
 pyarrow
+seaborn
+matplotlib
+pandas
+numpy
+gradio

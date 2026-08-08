@@ -1,7 +1,9 @@
+<!-- prettier-ignore -->
 <div align="center">
 
 
-# 🧠 llm-fine-tuning
+# llm-fine-tuning
+
 *Practical experiments for fine-tuning Large Language Models (LLMs) and Vision Transformers (ViT)*
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -9,17 +11,25 @@
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-yellow?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org/)
 
-[Overview](#overview) • [Projects](#projects) • [Getting Started](#getting-started) • [Usage](#usage)
+⭐ If you like this project, star it on GitHub — it helps a lot!
 
-<img src="assets/project-ecosystem.svg" alt="AI Experiments Ecosystem" width="100%" />
+[Overview](#overview) • [Projects](#projects) • [Getting started](#getting-started) • [Usage](#usage)
+
+<img src="assets/project-ecosystem.svg" alt="Project Ecosystem" align="center" height="150" />
+
 </div>
+
+This repository is a collection of practical experiments and implementations for fine-tuning Large Language Models (LLMs) and training Computer Vision (CV) models. Each project is a standalone notebook demonstrating how to use the Hugging Face ecosystem, PyTorch, and PEFT (Parameter-Efficient Fine-Tuning) methods to build specific capabilities. You can use these samples as a starting point for your own models or to learn more about AI development.
+
+> [!NOTE]  
+> **What's QLoRA?**<br>
+> The models trained in this repository use 4-bit quantization (QLoRA) to allow fine-tuning on consumer-grade hardware. This significantly reduces memory footprint while maintaining performance.
 
 ## Overview
 
-This repository contains practical experiments and implementations for fine-tuning Large Language Models (LLMs) and training Computer Vision (CV) models. The workspace is structured into dedicated projects exploring different model architectures and optimization techniques using the Hugging Face ecosystem, PyTorch, and PEFT (Parameter-Efficient Fine-Tuning) methods.
+Building and fine-tuning AI applications can be complex, but using modern libraries like `transformers`, `peft`, and `trl` greatly simplifies the process. This workspace is structured into dedicated projects exploring different model architectures, NLP concepts, and optimization techniques.
 
-> [!NOTE]  
-> The models trained in this repository use 4-bit quantization (QLoRA) to allow fine-tuning on consumer-grade hardware. 
+While walking through this collection of ready-to-use notebooks, you'll learn how to solve common problems and build models across text and image domains.
 
 ## Projects
 
@@ -35,26 +45,45 @@ Training a Vision Transformer (ViT) model to classify images of traditional Indi
 - **Libraries**: `torchvision`, `evaluate`, and `transformers`.
 - **Location**: [`/vit-indian-food-classification`](./vit-indian-food-classification)
 
-## Getting Started
+### 🎭 Sentiment Classification
+Fine-tuning a BERT-based model (`bert-base-uncased`) for text classification.
+- **Techniques**: Text classification, trainer API, dataset processing.
+- **Libraries**: `transformers`, `datasets`.
+- **Location**: [`/sentiment-classification`](./sentiment-classification)
 
-Ensure you have the following installed on your local machine:
+### 📚 NLP Lessons & Basics
+A collection of introductory notebooks exploring foundational NLP and LLM concepts.
+- **Topics Covered**: Tokenization, NLP Pipelines, Batching and Padding, Temperature, Repeatability, and Model Bias.
+- **Location**: [`/lessons`](./lessons)
+
+## Getting started
+
+There are multiple ways to get started with this project. Ensure you have the following installed on your local machine:
+
 - [Python 3.10+](https://www.python.org/downloads/)
-- [Jupyter Notebook](https://jupyter.org/install) or JupyterLab
+- [Git](https://git-scm.com/downloads)
 
-You will also need a [Hugging Face token](https://huggingface.co/settings/tokens) with read/write access if you intend to download gated models (like Gemma) or push your trained models to the hub. 
+You will also need a [Hugging Face token](https://huggingface.co/settings/tokens) with read/write access to download gated models (like Gemma) or push your trained models to the hub. 
 
-### Installation
+### Local Environment
 
-1. Clone the repository and navigate to the project directory.
+1. Clone the repository and navigate to the project directory:
+   ```bash
+   git clone https://github.com/ksbisht941/llm-fine-tuning.git
+   cd llm-fine-tuning
+   ```
+
 2. Create and activate a virtual environment:
    ```bash
    python -m venv .venv
    source .venv/bin/activate
    ```
+
 3. Install the required dependencies:
    ```bash
    pip install -r requirements.txt
    ```
+
 4. Create a `.env` file in the root directory and add your Hugging Face token:
    ```env
    HF_TOKEN=your_hugging_face_token
@@ -64,7 +93,7 @@ You will also need a [Hugging Face token](https://huggingface.co/settings/tokens
 
 Each project is self-contained within its respective Jupyter Notebook. To run the experiments:
 
-1. Launch Jupyter Notebook from the root directory:
+1. Launch Jupyter Notebook or JupyterLab from the root directory:
    ```bash
    jupyter notebook
    ```
@@ -72,4 +101,4 @@ Each project is self-contained within its respective Jupyter Notebook. To run th
 3. Open the `.ipynb` file and run the cells sequentially. 
 
 > [!WARNING]  
-> Fine-tuning LLMs requires a GPU for reasonable execution times. Ensure you have access to a CUDA-enabled GPU (or use Google Colab / Azure ML) before running the Gemma fine-tuning notebook.
+> Fine-tuning LLMs requires a GPU for reasonable execution times. Ensure you have access to a CUDA-enabled GPU (or use cloud environments like Google Colab, Azure ML, or AWS SageMaker) before running the intensive fine-tuning notebooks.
