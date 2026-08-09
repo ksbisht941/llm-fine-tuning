@@ -56,8 +56,8 @@ ehthumbs.db
 Thumbs.db
 
 # Food Classification Models
-vit-indian-food-classification/food_classification/
-vit-indian-food-classification/train_dir/
+image-classification/food_classification/
+image-classification/train_dir/
 
 # Sentiment Classification Models
 sentiment-classification/bert_base_uncased_text-classification-model/
