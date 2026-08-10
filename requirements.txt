@@ -21,3 +21,4 @@ matplotlib
 pandas
 numpy
 gradio
+kaggle
