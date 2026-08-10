@@ -43,8 +43,8 @@
 <rect x="101" y="328" width="44" height="44" rx="12" fill="#4C86EF"/>
 <!-- Text Bubble Icon -->
 <g fill="#FFFFFF"><rect x="113" y="340" width="20" height="14" rx="3"/><polygon points="117,354 125,354 117,362"/></g>
-<text x="159" y="348" class="b" font-size="19" fill="#1E242B">LLM Fine-Tuning</text>
-<text x="101" y="410" class="t" font-size="14" fill="#6B7480">gemma-english-quotes</text>
+<text x="159" y="348" class="b" font-size="19" fill="#1E242B">Text Generation</text>
+<text x="101" y="410" class="t" font-size="14" fill="#6B7480">3_text-generation</text>
 <text x="101" y="436" class="t" font-size="14" fill="#6B7480">LoRA · QLoRA · PEFT</text>
 
 <!-- Card 2 -->
@@ -53,7 +53,7 @@
 <!-- Eye / Vision Icon -->
 <g fill="none" stroke="#FFFFFF" stroke-width="2.6"><path d="M479 350 Q493 336 507 350 Q493 364 479 350" /><circle cx="493" cy="350" r="4"/></g>
 <text x="529" y="348" class="b" font-size="19" fill="#1E242B">Computer Vision</text>
-<text x="471" y="410" class="t" font-size="14" fill="#6B7480">vit-indian-food-classification</text>
+<text x="471" y="410" class="t" font-size="14" fill="#6B7480">4_image-classification</text>
 <text x="471" y="436" class="t" font-size="14" fill="#6B7480">ViT · Feature Extraction</text>
 
 <!-- Card 3 -->
@@ -62,7 +62,16 @@
 <!-- Smile / Sentiment Icon -->
 <g fill="none" stroke="#FFFFFF" stroke-width="2.5"><circle cx="863" cy="350" r="10"/><path d="M857 353 Q863 358 869 353"/><circle cx="859" cy="346" r="1.5" fill="#FFFFFF" stroke="none"/><circle cx="867" cy="346" r="1.5" fill="#FFFFFF" stroke="none"/></g>
 <text x="899" y="348" class="b" font-size="19" fill="#1E242B">NLP Classification</text>
-<text x="841" y="410" class="t" font-size="14" fill="#6B7480">sentiment-classification</text>
+<text x="841" y="410" class="t" font-size="14" fill="#6B7480">1_sentiment-classification</text>
 <text x="841" y="436" class="t" font-size="14" fill="#6B7480">BERT · Text Classification</text>
+
+<!-- Card 4 -->
+<g filter="url(#sh)"><rect x="1185" y="300" width="340" height="180" rx="22" fill="#FFFFFF"/></g>
+<rect x="1211" y="328" width="44" height="44" rx="12" fill="#F4B400"/>
+<!-- Search/Magnify Icon -->
+<g fill="none" stroke="#FFFFFF" stroke-width="2.6"><circle cx="1230" cy="347" r="7"/><path d="M1235 352 L1242 359" /></g>
+<text x="1269" y="348" class="b" font-size="19" fill="#1E242B">Question Answering</text>
+<text x="1211" y="410" class="t" font-size="14" fill="#6B7480">2_question-and-answering</text>
+<text x="1211" y="436" class="t" font-size="14" fill="#6B7480">Extractive QA</text>
 
 </svg>
