@@ -22,3 +22,4 @@ pandas
 numpy
 gradio
 kaggle
+unsloth
