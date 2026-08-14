@@ -63,3 +63,7 @@ image-classification/train_dir/
 sentiment-classification/bert_base_uncased_text-classification-model/
 sentiment-classification/bert_base_uncased_trained_model/
 sentiment-classification/tmp_trainer/
+
+# Text Generation Models
+3_text-generation/qwen_qa360_lora_model/
+3_text-generation/qwen_qa360_lora_output/
